@@ -22,7 +22,7 @@ inputs.bbpb = {
 inputs.bbpb.packages.${system}.bbpb
 ```
 
-Following `nixpkgs` puts bbpb in the same interpreter's package set as other Python code. A consumer must ensure its default Python satisfies upstream's requirement.
+Following `nixpkgs` puts bbpb in the same interpreter's package set as other Python code. Upstream declares `requires-python >= 3.8, < 4.0`; a consumer must ensure its default Python satisfies that requirement.
 
 ## Build hosts
 
